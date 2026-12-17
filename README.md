@@ -2,13 +2,12 @@
 
 A gentle routines and goals planner with a mobile-first interface, local planner data, and optional Supabase authentication.
 
-## Development
+## Build
 
 Requires Node.js 20 or newer.
 
 1. Run `npm install`.
-2. Run `npm run dev`.
-3. To create a static build, run `npm run build`.
+2. Run `npm run build` to create the static site in `dist/`.
 
 ## Configuration
 
