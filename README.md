@@ -1,5 +1,5 @@
 # Daylight — ADHD daily planner
-
+If you or anyone arround you suffers with adhd and battles with planning, scheduling and doing activities try this application
 A gentle routines and goals planner with a mobile-first interface, local planner data, and optional Supabase authentication.
 
 ## Build
